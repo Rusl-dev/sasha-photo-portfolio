@@ -1,0 +1,50 @@
+/* Мужской editorial-образ сайта Саши. */
+:root {
+  --ink: #151716;
+  --paper: #e8e6e0;
+  --sand: #b8b5ab;
+  --clay: #95623f;
+  --line: #c8c6bc;
+}
+
+.gallery-item {
+  border-radius: 15px;
+}
+
+.hero-shade {
+  background: linear-gradient(90deg, rgba(5, 7, 6, .78), rgba(5, 7, 6, .14) 72%);
+}
+
+.featured,
+.intro,
+.faq {
+  background-color: #e1dfd8;
+}
+
+.about {
+  background: #bcb9af;
+}
+
+.services {
+  background: #191b1a;
+}
+
+.service-card.featured-card {
+  background: #303431;
+}
+
+.contact {
+  background: #4b5149;
+}
+
+.contact .button-light {
+  color: #20231f;
+}
+
+.logo { letter-spacing: .12em; }
+
+.eyebrow { color: #746c62; }
+
+.service-card button span,
+.text-link b,
+.steps b { color: #95623f; }

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Профессиональный фотограф в Астане — портретные, семейные, свадебные и коммерческие фотосессии." />
+  <meta property="og:title" content="AURA — профессиональный фотограф в Астане" />
+  <meta property="og:description" content="Сохраняю настоящие эмоции в фотографиях." />
+  <meta property="og:type" content="website" />
+  <title>AURA — фотограф в Астане</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="overrides.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">AURA<span>photo</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню"><i></i><i></i></button>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#portfolio">Портфолио</a><a href="#services">Услуги</a><a href="#about">Обо мне</a><a href="#contacts">Контакты</a>
+    </nav>
+    <button class="header-cta" data-open-form>Записаться</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=2000&q=85" alt="Портрет девушки в естественном свете" fetchpriority="high" />
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">ФОТОГРАФ · АСТАНА</p>
+        <h1>Настоящие моменты.<br><em>Вне времени.</em></h1>
+        <p class="hero-copy">Сохраняю чувства, взгляды и истории — бережно, красиво, по-настоящему.</p>
+        <div class="hero-actions"><button class="button button-light" data-open-form>Записаться на съёмку</button><a class="text-link light" href="#portfolio">Смотреть работы <b>↘</b></a></div>
+      </div>
+      <div class="scroll-note">ЛИСТАЙТЕ <span></span></div>
+    </section>
+
+    <section class="intro section">
+      <p class="eyebrow">МОЙ ВЗГЛЯД</p>
+      <div><h2>Фотография — это<br><em>чувство, которое остаётся.</em></h2><p class="lead">Я создаю кадры без лишнего шума: живые, эстетичные и наполненные вами. Помогаю чувствовать себя уверенно перед камерой и превращаю съёмку в приятный опыт.</p><a href="#about" class="text-link">Познакомиться ближе <b>↘</b></a></div>
+    </section>
+
+    <section class="featured" id="portfolio">
+      <div class="section-head"><div><p class="eyebrow">ИЗБРАННЫЕ РАБОТЫ</p><h2>Истории <em>в кадре</em></h2></div><a href="#portfolio-grid" class="text-link">Все работы <b>↘</b></a></div>
+      <div class="filters" role="tablist"><button class="active" data-filter="all">Все</button><button data-filter="portrait">Портрет</button><button data-filter="family">Семья</button><button data-filter="love">Love story</button><button data-filter="wedding">Свадьбы</button><button data-filter="brand">Бренды</button></div>
+      <div class="gallery" id="portfolio-grid">
+        <button class="gallery-item tall" data-category="portrait" data-full="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1800&q=85"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80" alt="Портретная съёмка" loading="lazy" /><span>Портретная съёмка <b>↗</b></span></button>
+        <button class="gallery-item" data-category="love" data-full="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1800&q=85"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="Фотосессия пары" loading="lazy" /><span>Love story <b>↗</b></span></button>
+        <button class="gallery-item" data-category="brand" data-full="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=85"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Контент для бренда" loading="lazy" /><span>Контент для бренда <b>↗</b></span></button>
+        <button class="gallery-item wide" data-category="family" data-full="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=85"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1100&q=80" alt="Семейная фотосессия" loading="lazy" /><span>Семейная история <b>↗</b></span></button>
+        <button class="gallery-item" data-category="wedding" data-full="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80" alt="Свадебная фотография" loading="lazy" /><span>Свадебный день <b>↗</b></span></button>
+      </div>
+    </section>
+
+    <section class="services section" id="services"><div class="section-head"><div><p class="eyebrow">УСЛУГИ И СТОИМОСТЬ</p><h2>Выберите свою<br><em>историю</em></h2></div><p class="section-copy">В каждый пакет входит моя внимательность к деталям, помощь в подготовке и авторская обработка всех выбранных кадров.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><p>01</p><h3>Портретная<br>съёмка</h3><ul><li>1 час съёмки</li><li>30 фотографий в обработке</li><li>Готовность до 10 дней</li></ul><div><strong>от 45 000 ₸</strong><button data-open-form>Заказать <span>↗</span></button></div></article>
+        <article class="service-card featured-card"><p>02</p><h3>Love story<br>& пары</h3><ul><li>1,5 часа съёмки</li><li>50 фотографий в обработке</li><li>Помощь с концепцией</li></ul><div><strong>от 60 000 ₸</strong><button data-open-form>Заказать <span>↗</span></button></div></article>
+        <article class="service-card"><p>03</p><h3>Семейная<br>история</h3><ul><li>1 час съёмки</li><li>40 фотографий в обработке</li><li>Готовность до 14 дней</li></ul><div><strong>от 55 000 ₸</strong><button data-open-form>Заказать <span>↗</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="about" id="about"><div class="about-image"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1100&q=80" alt="Фотограф Алина Соколова" loading="lazy" /></div><div class="about-copy"><p class="eyebrow">О ФОТОГРАФЕ</p><h2>Привет,<br>я <em>Алина.</em></h2><p>Фотографирую людей и их важные истории уже более 8 лет. Верю, что лучшие кадры появляются не из идеальных поз, а из доверия, лёгкости и присутствия в моменте.</p><p>Мой стиль — светлый, честный и деликатный. Я буду рядом, подскажу, поддержу и поймаю то самое.</p><div class="stats"><span><b>8+</b>лет в профессии</span><span><b>500+</b>снятых историй</span></div><button class="text-link" data-open-form>Давайте создадим вашу историю <b>↗</b></button></div></section>
+
+    <section class="process section"><p class="eyebrow">КАК ВСЁ ПРОИСХОДИТ</p><h2>От идеи до <em>готовых кадров</em></h2><div class="steps"><article><b>01</b><h3>Знакомимся</h3><p>Вы оставляете заявку, а я отвечаю на все вопросы.</p></article><article><b>02</b><h3>Готовимся</h3><p>Обсуждаем настроение, место, образы и детали.</p></article><article><b>03</b><h3>Снимаем</h3><p>Проживаем красивый день и никуда не спешим.</p></article><article><b>04</b><h3>Получаете фото</h3><p>Передаю готовую историю в личной онлайн-галерее.</p></article></div></section>
+
+    <section class="quote"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1800&q=80" alt="Атмосферный портрет" loading="lazy" /><div><p class="eyebrow light">ОТЗЫВЫ</p><blockquote>“Алина умеет видеть красоту в самых простых моментах. На съёмке было легко, а фотографии хочется пересматривать снова и снова.”</blockquote><p class="client">Динара · семейная съёмка</p><div class="quote-dots"><b></b><i></i><i></i></div></div></section>
+
+    <section class="faq section"><div><p class="eyebrow">ВОПРОСЫ</p><h2>Возможно, вы<br><em>хотели спросить</em></h2></div><div class="accordion"><details open><summary>Как записаться на фотосессию?<span>+</span></summary><p>Оставьте заявку на сайте или напишите мне в WhatsApp. Я свяжусь с вами, чтобы обсудить детали и забронировать дату.</p></details><details><summary>Поможете с выбором образа и локации?<span>+</span></summary><p>Да, после бронирования я отправляю подробный гид по подготовке и помогаю подобрать подходящую локацию.</p></details><details><summary>Сколько фотографий я получу?<span>+</span></summary><p>Количество зависит от выбранного пакета. Все удачные кадры проходят бережную авторскую обработку.</p></details><details><summary>Можно ли провести съёмку в другом городе?<span>+</span></summary><p>Да, я открыта к съёмкам за пределами Астаны. Условия выезда обсудим индивидуально.</p></details></div></section>
+
+    <section class="contact" id="contacts"><p class="eyebrow light">ДАВАЙТЕ СОЗДАДИМ ЧТО-ТО ОСОБЕННОЕ</p><h2>Ваша история<br><em>начинается здесь.</em></h2><button class="button button-light" data-open-form>Записаться на фотосессию</button><div class="contact-links"><a href="tel:+77010000000">+7 701 000 00 00</a><a href="mailto:hello@auraphoto.kz">hello@auraphoto.kz</a><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a><a href="https://wa.me/77010000000" target="_blank" rel="noreferrer">WhatsApp</a></div></section>
+  </main>
+  <footer><a class="logo" href="#top">AURA<span>photo</span></a><p>© 2026 Алина Соколова · фотограф в Астане</p><button class="admin-link" id="adminOpen">Управление сайтом</button></footer>
+
+  <dialog class="modal" id="formModal"><button class="modal-close" aria-label="Закрыть">×</button><p class="eyebrow">ЗАЯВКА НА СЪЁМКУ</p><h2>Расскажите<br><em>о вашей идее</em></h2><form id="bookingForm"><label>Ваше имя<input required name="name" placeholder="Как к вам обращаться?" /></label><label>Телефон / WhatsApp<input required name="phone" type="tel" placeholder="+7 700 000 00 00" /></label><label>Услуга<select name="service"><option>Портретная съёмка</option><option>Love story & пары</option><option>Семейная история</option><option>Свадебная съёмка</option><option>Другое</option></select></label><label>Желаемая дата<input name="date" type="date" /></label><label>Комментарий<textarea name="comment" placeholder="Расскажите о ваших пожеланиях"></textarea></label><input class="honeypot" tabindex="-1" autocomplete="off" name="website" /><button class="button" type="submit">Отправить заявку</button><p class="form-message" aria-live="polite"></p></form></dialog>
+  <dialog class="modal admin-modal" id="adminModal"><button class="modal-close" aria-label="Закрыть">×</button><p class="eyebrow">ДЕМО АДМИН-ПАНЕЛИ</p><h2>Управление<br><em>контентом</em></h2><p>Подключите CMS (например, Sanity или Strapi), чтобы редактировать портфолио, цены, отзывы и заявки без кода.</p><div class="admin-list"><button>Портфолио <span>12 работ</span></button><button>Услуги и цены <span>3 пакета</span></button><button>Заявки <span>0 новых</span></button><button>Отзывы и FAQ <span>8 записей</span></button></div></dialog>
+  <dialog class="lightbox" id="lightbox"><button class="modal-close" aria-label="Закрыть">×</button><img src="" alt="Работа из портфолио" /></dialog>
+  <script src="app.js"></script>
+  <script src="identity.js"></script>
+</body>
+</html>
